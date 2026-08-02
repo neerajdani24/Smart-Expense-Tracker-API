@@ -14,13 +14,13 @@ REST API for managing personal expenses. Built with **FastAPI**, in-memory stora
 ## Install dependencies
 
 ```bash
-pip install -r requirements.txt
+python -m pip install -r requirements.txt
 ```
 
 ## Start the server
 
 ```bash
-uvicorn src.main:app --reload
+python -m uvicorn src.main:app --reload
 ```
 
 The API will be available at `http://127.0.0.1:8000`. Interactive Swagger UI: `http://127.0.0.1:8000/docs`.
@@ -28,7 +28,7 @@ The API will be available at `http://127.0.0.1:8000`. Interactive Swagger UI: `h
 ## Run tests
 
 ```bash
-pytest
+python -m pytest
 ```
 
 ## API endpoints
